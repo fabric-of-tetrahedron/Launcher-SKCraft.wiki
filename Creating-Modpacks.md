@@ -165,7 +165,7 @@ And remember to upload in binary mode if you use FTP.
 
 At this point,
 
-* You may want to replace all the images in `launcher/src/main/resources/com/skcraft/launcher/` if you have not done so yet.
-* You may want to change the name of the launcher in `launcher/src/main/resources/com/skcraft/launcher/lang/Launcher.properties` if you have not done so yet.
+* You may want to replace all the images in `launcher/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft/` if you have not done so yet.
+* You may want to change the name of the launcher in `launcher/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft/lang/Launcher.properties` if you have not done so yet.
 
 You can now release the launcher (the `.jar` in `launcher/build/libs`), but you likely want to use the bootstrapper instead which can handle self-updating of the launcher. See [[Configuring-Self-Update]].

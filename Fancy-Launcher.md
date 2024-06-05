@@ -12,7 +12,7 @@ If you are using the bootstrapper, you will also need to change the "launcherCla
 launcherClass=com.skcraft.launcher.FancyLauncher
 ```
 
-The background image can changed in `launcher-fancy/src/main/resources/com/skcraft/launcher`.
+The background image can changed in `launcher-fancy/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft`.
 
 ## News Page
 

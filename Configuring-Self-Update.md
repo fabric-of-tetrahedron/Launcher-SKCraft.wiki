@@ -2,7 +2,7 @@ The bootstrap is a separate program used to self-update the launcher. Following 
 
 ## What The Boostrapper Does
 
-1. When the boostrapper loads, it picks a folder to store the launcher's files and modpacks ([here's the code](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/blob/master/launcher-bootstrap/src/main/java/com/skcraft/launcher/Bootstrap.java#L193)).
+1. When the boostrapper loads, it picks a folder to store the launcher's files and modpacks ([here's the code](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/blob/master/launcher-bootstrap/src/main/java/com/fabric-of-tetrahedron/Launcher-SKCraft/Bootstrap.java#L193)).
 2. If the launcher has already been downloaded (it checks in the `launcher/` folder), the boostrapper will run the launcher.
 3. If not:
     1. A `latest.json` file from your website is fetched (you make this file below).
@@ -50,7 +50,7 @@ pack200 --no-gzip launcher.jar.pack launcher-X.Y.Z.jar
 
 ## Customizing the Bootstrapper
 
-Inside the folder `launcher-bootstrap/src/main/resources/com/skcraft/launcher/` will be:
+Inside the folder `launcher-bootstrap/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft/` will be:
 
 * `lang/`, which contains language files you should change
 * `bootstrap.properties`, which contain important settings you must change
