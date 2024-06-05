@@ -2,37 +2,37 @@
 
 Tutorial
 
-1. [[Initial Steps]]
-    * [[Customizing the Launcher|Initial Steps#customizing the launcher]]
-2. [[Creating Modpacks]]
-    * [[Using Loaders]]
-    * [[Optional Features]]
-    * [[Command Line Tools]]
-3. [[Configuring Self-Update]]
+1. [[Initial-Steps]]
+    * [[Initial-Steps#Customizing the Launcher]]
+2. [[Creating-Modpacks]]
+    * [[Using-Loaders]]
+    * [[Optional-Features]]
+    * [[Command-Line-Tools]]
+3. [[Configuring-Self-Update]]
 
 Launcher Features:
 
-* [[Fancy Launcher]]
-* [[Portable Mode]]
-* [[Hidden Modpacks]]
-* [[Deploying Server Modpacks]]
-* [[Launcher Arguments]]
-* [[Custom JAR]] (.jar mods)
-* [[Custom Version Manifest]]
+* [[Fancy-Launcher]]
+* [[Portable-Mode]]
+* [[Hidden-Modpacks]]
+* [[Deploying-Server-Modpacks]]
+* [[Launcher-Arguments]]
+* [[Custom-JAR]] (.jar mods)
+* [[Custom-Version-Manifest]]
 
 Customization:
 
 * [[Localization]]
-* [[News Page Guide]]
-* [[Custom Microsoft OAuth application]]
-* [[Using an IDE]] (Eclipse, IntelliJ)
+* [[News-Page-Guide]]
+* [[Custom-Microsoft-OAuth-application]]
+* [[Using-an-IDE]] (Eclipse, IntelliJ)
 
 Additional Reading:
 
 * [[FAQ]]
-* [[Common Problems]]
-* [[Website Hosting]]
-* [[Getting Help]]
+* [[Common-Problems]]
+* [[Website-Hosting]]
+* [[Getting-Help]]
 
 **Find the launcher useful?**
 
