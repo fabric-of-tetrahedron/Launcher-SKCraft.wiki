@@ -9,7 +9,7 @@ There are four major parts:
 
 You'll have something to test after every major step, so you can tell if everything is working for you.
 
-If you ever need help during one of these steps, see [[Getting Help]].
+If you ever need help during one of these steps, see [[Getting-Help]].
 
 ## Requirements
 
@@ -111,4 +111,4 @@ This launcher version is "portable," so it stores its data files in the current 
 
 ## Next Steps
 
-So far, so good. Onto the next page: [[Creating Modpacks]]
+So far, so good. Onto the next page: [[Creating-Modpacks]]
