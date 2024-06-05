@@ -25,7 +25,7 @@ If you find a Java version above 8 which still has Oracle support, and that the 
 ## Compiling the Launcher
 
 1. Install the [Java 8 Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Set your `JAVA_HOME` environment variable to point to your JDK install. Google/search engine will assist. If you're too lazy [here](http://bfy.tw/NOip)
-2. Download [the source code](https://github.com/SKCraft/Launcher/archive/master.zip).
+2. Download [the source code](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/archive/master.zip).
 3. Extract it somewhere.
 4. Do one of the following in the extracted folder:
     * Windows users: Double click `build.bat`

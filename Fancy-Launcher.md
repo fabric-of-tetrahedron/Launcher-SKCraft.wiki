@@ -1,6 +1,6 @@
 The fancy launcher can be found in `launcher-fancy`. It is identical to the regular launcher except that it uses a skin.
 
-![The Skin](https://github.com/SKCraft/Launcher/raw/master/readme/launcher_skinned.png)
+![The Skin](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/raw/master/readme/launcher_skinned.png)
 
 ## Usage
 

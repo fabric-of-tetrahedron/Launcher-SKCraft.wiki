@@ -1,4 +1,4 @@
-Get the latest Modpack Creator tools: https://github.com/SKCraft/Launcher/wiki/Initial-Steps#what-was-just-created
+Get the latest Modpack Creator tools: https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/wiki/Initial-Steps#what-was-just-created
 
 ## Create a Workspace
 
