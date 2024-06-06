@@ -1,22 +1,24 @@
-When you log in to a Microsoft account in the launcher, you see this screen:
+以下是该Markdown文件的中文翻译，保留了原始的内部链接名称：
 
-![Microsoft authentication screen showing SKCraft launcher](https://i.witch.press/WY40qsil.png)
+当你在启动器中登录Microsoft账户时，你会看到这个界面：
 
-You may wish to create a custom OAuth application to remove the reference to "SKCraft Launcher"
+![Microsoft认证界面显示SKCraft启动器](https://i.witch.press/WY40qsil.png)
 
-## Creating a custom OAuth application
+你可能希望创建一个自定义的OAuth应用程序，以去除对"SKCraft Launcher"的引用。
 
-1. Read [Microsoft's quick-start guide](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app). Note that you want to make an app for "Mobile and desktop applications" - you set this in the dropdown next to the redirect URI.
-2. Navigate to the Authentication tab on the left of the app's management page, and add a new redirect URI to `http://localhost`:
+## 创建自定义OAuth应用程序
 
-![Screenshot showing the process for adding a new redirect URI](https://cdn.discordapp.com/attachments/943616027911135292/943638109642457148/shot-160222-223530.png)
+1. 阅读[Microsoft的快速入门指南](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)。注意，你需要为“移动和桌面应用程序”创建一个应用程序 - 你可以在重定向URI旁边的下拉菜单中设置这一点。
+2. 导航到应用管理页面左侧的身份验证标签，并添加一个新的重定向URI到`http://localhost`：
 
-3. Scroll down and ensure the required features are enabled:
-  - Personal Microsoft accounts only
-  - Live SDK support: yes
-  - Allow public client flows: yes
+![显示添加新重定向URI过程的截图](https://cdn.discordapp.com/attachments/943616027911135292/943638109642457148/shot-160222-223530.png)
 
-![Screenshot of extra settings](https://cdn.discordapp.com/attachments/943616027911135292/943638109910884382/shot-160222-223709.png)
+3. 向下滚动并确保启用以下必需功能：
+  - 仅个人Microsoft账户
+  - Live SDK支持：是
+  - 允许公共客户端流：是
 
-4. Put the client ID of your new app in `launcher.properties`
-5. Test the login process; you will have to authorize the new app!
+![额外设置的截图](https://cdn.discordapp.com/attachments/943616027911135292/943638109910884382/shot-160222-223709.png)
+
+4. 将新应用的客户端ID放入`launcher.properties`
+5. 测试登录过程；你将需要授权新应用！

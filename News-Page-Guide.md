@@ -1,14 +1,16 @@
-The news page in the launcher is shown using Java's Swing web browser, which is fairly poor. It supports a basic level of CSS but has no or minimal support of CSS3.
+以下是该Markdown文件的中文翻译：
 
-In addition, make sure that your pages are not too complex. Your news page should be specifically tailored for the launcher (don't just point the news page at some existing page).
+启动器中的新闻页面是使用Java的Swing网页浏览器显示的，这个浏览器相当差。它支持基本的CSS，但对CSS3的支持几乎没有或非常少。
 
-## What Not To Do
+此外，请确保你的页面不过于复杂。你的新闻页面应专门为启动器量身定制（不要只是将新闻页面指向某个现有页面）。
 
-* Don't try to use shortcut hex colors in CSS (i.e. `#fff`)
+## 不要做的事
 
-## Transparent Background
+* 不要尝试在CSS中使用简写的十六进制颜色（例如 `#fff`）
 
-The launcher is configured to have the web browser be transparent, so unless you set a background color on the webpage, the background of the launcher will show through. Transparency is desired for the [[Fancy Launcher]], but if you are using the regular boring launcher, you should probably set a background.
+## 透明背景
+
+启动器被配置为网页浏览器透明，因此除非你在网页上设置背景颜色，否则启动器的背景将显示出来。对于[[Fancy Launcher]]，需要透明背景，但如果你使用的是普通启动器，你应该设置背景颜色。
 
 ```html
 <style>
@@ -16,16 +18,16 @@ body { background: #ffffff; }
 </style>
 ```
 
-## Launcher Version
+## 启动器版本
 
-In `launcher.properties` is a `newsUrl` parameter. It can have a "%s" that will be replaced with a (URL-encoded) copy of the launcher version.
+在`launcher.properties`中有一个`newsUrl`参数。它可以包含一个"%s"，该符号将被替换为启动器版本的（URL编码的）副本。
 
-For example:
+例如：
 
 ```ini
 newsUrl=http://example.com/news.html?version=%s
 ```
 
-## Troubleshooting
+## 故障排除
 
-If no page loads at all (it's blank), you are probably using an overly complex page. This generally doesn't happen if you built a page from scratch specifically for the browser.
+如果页面完全不加载（是空白的），你可能使用了一个过于复杂的页面。如果你专门为浏览器从头开始构建页面，通常不会发生这种情况。

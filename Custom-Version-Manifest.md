@@ -1,36 +1,36 @@
-The version manifest is used by the launcher (as well as Mojang's launcher) to determine:
+版本清单用于启动器（以及Mojang的启动器）确定：
 
-* The Java libraries to load
-* The command line arguments to run Minecraft with
-* The main class to run
-* The version of Minecraft to obtain assets (textures, sounds, etc.) for
+* 要加载的Java库
+* 运行Minecraft的命令行参数
+* 要运行的主类
+* 获取Minecraft资源（纹理、声音等）的版本
 
-For every version of Minecraft, there is an associated version manifest file.
+每个版本的Minecraft都有一个关联的版本清单文件。
 
-## Mod Loaders
+## Mod加载器
 
-Mod loaders like Forge, LiteLoader, Fabric, and a small minority of other mods make modifications to the version manifest. Changes include:
+像Forge、LiteLoader、Fabric等Mod加载器，以及少量其他Mod，会对版本清单进行修改。修改包括：
 
-* Adding more libraries to the list
-* Changing the main class
-* Appending to or replacing the command line arguments
+* 添加更多的库到列表中
+* 更改主类
+* 追加或替换命令行参数
 
-You can check the embedded version manifest of your loader-based packs if you're curious about what changes are made.
+如果你对加载器基础包中的更改感到好奇，可以检查嵌入的版本清单。
 
-## Sourcing the Version Manifest
+## 获取版本清单
 
-When you use the launcher's tools to build the modpack, the manifest is downloaded from Mojang's server for the selected Minecraft version, and then modifications required by any mods loaders (or mods) in the loaders/ folder are applied.
+当你使用启动器的工具构建mod包时，清单会从Mojang的服务器下载所选Minecraft版本的文件，然后应用加载器/文件夹中的任何Mod加载器（或Mod）所需的修改。
 
-This version manifest is embedded into the package manifest, which the launcher later uses.
+这个版本清单嵌入到包清单中，稍后启动器会使用它。
 
-## Custom Version Manifests
+## 自定义版本清单
 
-Rather than sourcing the version manifest from Mojang, you can provide your own.
+与其从Mojang获取版本清单，你可以提供自己的版本清单。
 
-Simply add in a **version.json** file into your modpack's project files. It should go into the root folder, **not** src/.
+只需在你的mod包的项目文件中添加一个**version.json**文件。它应该放在根文件夹中，而不是src/。
 
-### From a Mojang Launcher Profile
+### 来自Mojang启动器配置文件
 
-If you are using a version file from a Mojang launcher profile (that was added by an installer like the Forge installer), you may need to remove some libraries from this file before you can use it. The libraries that need to be removed are the ones that have been added directly into the .jar (like a .jar mod).
+如果你使用的是Mojang启动器配置文件中的版本文件（由像Forge安装器这样的安装程序添加），你可能需要在使用之前删除一些库。这些需要删除的库是那些已直接添加到.jar中的库（如.jar mod）。
 
-In addition, if there are libraries that were added to the version manifest by a installer and they weren't added into the .jar, you will have to host these libraries for download for the launcher.
+此外，如果有些库是由安装程序添加到版本清单中的而且没有添加到.jar中，你将不得不为启动器托管这些库以供下载。
