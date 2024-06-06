@@ -1,7 +1,7 @@
 ### java.lang.UnsupportedClassVersionError: Unsupported major.minor version 51.0
 
-This is because a mod (or library) was made with a newer version of Java than the one that the user is using.
+这是因为某个mod（或库）是使用比用户当前使用的Java版本更新的版本制作的。
 
-* 50 refers to Java 6 (so the user is using Java 5 or older)
-* 51 refers to Java 7 (so the user is using Java 6 or older)
-* 52 refers to Java 8 (so the user is using Java 7 or older)
+* 50指的是Java 6（因此用户使用的是Java 5或更旧的版本）
+* 51指的是Java 7（因此用户使用的是Java 6或更旧的版本）
+* 52指的是Java 8（因此用户使用的是Java 7或更旧的版本）

@@ -1,33 +1,33 @@
-You can make certain files optional that the user may opt into installing.
+你可以将某些文件设置为可选文件，让用户选择是否安装它们。
 
-![Optional Features](http://i.imgur.com/bPwxIkU.png)
+![可选功能](http://i.imgur.com/bPwxIkU.png)
 
-There are two ways to make files optional:
+有两种方法可以使文件可选：
 
-## Via the "Edit Config" Dialog
+## 通过“编辑配置”对话框
 
-You can use the Modpack Creator to adjust optional features.
+你可以使用Modpack Creator来调整可选功能。
 
-1. Use "Edit modpack.json" option under the "Edit" menu.
-2. Go to the "Optional Features" tab.
-3. Add features using the "New" button.
+1. 在“编辑”菜单下使用“编辑modpack.json”选项。
+2. 转到“可选功能”标签。
+3. 使用“新建”按钮添加功能。
 
-The feature configuration dialog will look like:
+功能配置对话框将如下所示：
 
-![Feature Configuration](http://i.imgur.com/Kusclp1.png)
+![功能配置](http://i.imgur.com/Kusclp1.png)
 
-* **Feature Name:** This will appear for the user as the feature name. You can put any valid character here.
-* **Recommendation:** Optionally pick a tag that gets displayed next to the feature (either "starred" or "avoid").
-* **Selected by Default:** Sets whether the feature is enabled by default the first time it appears.
-* **Description:** The user can read the description to consider whether he or she wants to use it.
-* **Include Patterns:** A list of paths (wildcard accepted) that will be included as part of this feature.
-* **Exclude Patterns:** Undoes anything that was included using "Include Patterns."
+* **功能名称：** 这将作为功能名称显示给用户。你可以在这里输入任何有效字符。
+* **推荐：** 可选地选择一个标签，该标签显示在功能旁边（“星标”或“避免”）。
+* **默认选择：** 设置该功能第一次出现时是否默认启用。
+* **描述：** 用户可以阅读描述以考虑是否要使用它。
+* **包含模式：** 将作为此功能一部分包含的路径列表（接受通配符）。
+* **排除模式：** 撤销使用“包含模式”包含的任何内容。
 
-## Via info.json files
+## 通过info.json文件
 
-These files are placed alongside the file to make them optional.
+这些文件与要使其可选的文件放在一起。
 
-In them, they contain:
+在这些文件中，它们包含：
 
 ```json
 {
@@ -38,12 +38,11 @@ In them, they contain:
     "selected": true
   }
 }
-
 ```
 
-### Naming the Files
+### 命名文件
 
-If the .jar is named `CoolGrass-1.0.jar`, you can name the `.info.json` file one of many choices:
+如果.jar文件名为`CoolGrass-1.0.jar`，你可以将`.info.json`文件命名为以下几种选择之一：
 
 * `CoolGrass-1.0.jar.info.json`
 * `CoolGrass-1.0.info.json`
@@ -52,4 +51,4 @@ If the .jar is named `CoolGrass-1.0.jar`, you can name the `.info.json` file one
 * `CoolGra.info.json`
 * `CoOlGRa.info.json`
 
-As you see, you can simply use the prefix of the file that you want to make optional.
+如你所见，你可以简单地使用要使其可选的文件的前缀。

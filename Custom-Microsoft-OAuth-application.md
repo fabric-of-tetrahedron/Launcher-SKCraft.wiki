@@ -1,5 +1,3 @@
-以下是该Markdown文件的中文翻译，保留了原始的内部链接名称：
-
 当你在启动器中登录Microsoft账户时，你会看到这个界面：
 
 ![Microsoft认证界面显示SKCraft启动器](https://i.witch.press/WY40qsil.png)

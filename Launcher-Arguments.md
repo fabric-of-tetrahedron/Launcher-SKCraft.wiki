@@ -1,20 +1,20 @@
-The launcher takes some arguments:
+启动器接受一些参数：
 
-* `--dir` to adjust the directory to store files (the bootstrapper sets this to a folder in My Documents/home folder)
-* `--bootstrap-version` is used by the bootstrapper
-* `--portable` tells the launcher that it should work in portable mode (however, it does not change the directory)
+* `--dir` 用于调整存储文件的目录（引导程序将其设置为“我的文档”/主文件夹中的一个文件夹）
+* `--bootstrap-version` 由引导程序使用
+* `--portable` 告诉启动器它应该在便携模式下工作（但是，它不会改变目录）
 
-In addition, there are some Java properties that can be set:
+此外，还有一些可以设置的Java属性：
 
-* `-Dcom.skcraft.launcher.propertiesFile=path/to/local.properties` can be used to override the launcher.properties file
+* `-Dcom.skcraft.launcher.propertiesFile=path/to/local.properties` 可以用来覆盖launcher.properties文件
 
-Note: Java properties must be set before `-jar`:
+注意：Java属性必须在`-jar`之前设置：
 
 ```
 java -Dcom.skcraft.launcher.propertiesFile=... -jar launcher.jar
 ```
 
-While arguments must go afterwards:
+而参数必须在之后：
 
 ```
 java -jar launcher.jar --dir personal

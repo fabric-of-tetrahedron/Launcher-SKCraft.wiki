@@ -1,5 +1,5 @@
-If you are distributing the launcher alone, then it's already in portable mode.
+如果你单独分发启动器，它已经是便携模式。
 
-But if you release the bootstrapper, users can switch on portable mode by creating a `portable.txt` file (with any content) in the same folder as the bootstrapper.
+但是如果你发布引导程序，用户可以通过在引导程序所在的文件夹中创建一个`portable.txt`文件（文件内容可以是任何内容）来开启便携模式。
 
-![Portable Mode](http://i.imgur.com/fHE33C5.png)
+![便携模式](http://i.imgur.com/fHE33C5.png)

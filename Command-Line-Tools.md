@@ -1,8 +1,8 @@
-You can build modpacks via command line tools as well.
+你也可以通过命令行工具构建mod包。
 
-## Building Modpacks
+## 构建Mod包
 
-Get the .jar from the `launcher-builder/build/libs/` folder.
+从`launcher-builder/build/libs/`文件夹获取.jar文件。
 
 ```
 java -jar launcher-builder-X.Y.Z-SNAPSHOT.jar
@@ -12,21 +12,21 @@ java -jar launcher-builder-X.Y.Z-SNAPSHOT.jar
     --manifest-dest "upload/your_modpack.json" 
 ```
 
-* "version" is the version of your modpack and it doesn't have to be a number -- whenever you want to push an update, you have to change the version code to anything else that has never been used before 
-* "input" is the folder with "loaders," "src," and "modpack.json" -- `.` means "the current folder"
-* "output" is the folder to put the output
-* "manifest-dest" is the manifest file that is generated
+* "version" 是你的mod包的版本，它不一定是一个数字 -- 每当你想推送更新时，你必须将版本代码更改为任何以前从未使用过的值
+* "input" 是包含 "loaders," "src," 和 "modpack.json" 的文件夹 -- `.` 意味着 "当前文件夹"
+* "output" 是放置输出的文件夹
+* "manifest-dest" 是生成的manifest文件
 
-![Command Prompt](http://i.imgur.com/Nt7nCHV.png)
+![命令提示符](http://i.imgur.com/Nt7nCHV.png)
 
-There should be a `upload/` folder now with the generated files.
+现在应该有一个`upload/`文件夹，其中包含生成的文件。
 
-![Generated Files](http://i.imgur.com/LLkHRSk.png)
+![生成的文件](http://i.imgur.com/LLkHRSk.png)
 
-## Deploying the Server
+## 部署服务器
 
-See [[Deploying Server Modpacks]].
+请参阅[[Deploying Server Modpacks]]。
 
-## Generating a Package Listing
+## 生成包列表
 
-There is no command line tool to do this. However, the format of packages.json is pretty simple so you should be able to generate it yourself easily.
+没有命令行工具可以做到这一点。然而，packages.json的格式非常简单，所以你应该能够轻松地自己生成它。

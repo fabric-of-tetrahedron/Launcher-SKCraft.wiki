@@ -1,47 +1,45 @@
-Below you can find details on various hosting providers that are available for hosting your launcher.
+## 知名、可信的公司
 
-## Well Known, Trusted Companies
-
-| Name | Price | Type | Notes |
+| 名称 | 价格 | 类型 | 备注 |
 |------|-------|------|-------|
-| [20i](https://www.20i.com/web-hosting) :star: | Paid | CDN, Shared Hosting, Virtual Private Servers | Trusted stable web host, CDN service included, reasonable pricing |
-| [Fasthosts](https://www.fasthosts.co.uk/) | Paid | Shared Hosting, Virtual Private Servers | Long running UK-based web hosting company, good pricing |
-| [DreamHost](https://www.dreamhost.com/) :star: | Paid | Shared Hosting, Cloud Hosting, Virtual Private Servers, Dedicated Servers | Very long running company |
-| [DigitalOcean](https://www.digitalocean.com/) :star: | Paid | Virtual Private Servers | Reliable |
-| [RamNode](https://www.ramnode.com/) :star: | Paid | Virtual Private Servers | Reliable |
-| [Linode](https://www.linode.com/) :star: | Paid | Virtual Private Servers | Reliable |
-| [Amazon AWS](https://aws.amazon.com/s3/pricing/) | Free for 1 year | Cloud Hosting | |
+| [20i](https://www.20i.com/web-hosting) :star: | 付费 | CDN, 共享主机, 虚拟专用服务器 | 可信赖的稳定网络主机，包含CDN服务，价格合理 |
+| [Fasthosts](https://www.fasthosts.co.uk/) | 付费 | 共享主机, 虚拟专用服务器 | 长期运行的英国网络托管公司，价格实惠 |
+| [DreamHost](https://www.dreamhost.com/) :star: | 付费 | 共享主机, 云主机, 虚拟专用服务器, 专用服务器 | 长期运行的公司 |
+| [DigitalOcean](https://www.digitalocean.com/) :star: | 付费 | 虚拟专用服务器 | 可靠 |
+| [RamNode](https://www.ramnode.com/) :star: | 付费 | 虚拟专用服务器 | 可靠 |
+| [Linode](https://www.linode.com/) :star: | 付费 | 虚拟专用服务器 | 可靠 |
+| [Amazon AWS](https://aws.amazon.com/s3/pricing/) | 免费一年 | 云主机 | |
 
-Note: Students can get the [GitHub Student Pack](https://education.github.com/pack), which gives $50 in DigitalOcean credit (good for 1 year of lowest tier hosting).
+注意：学生可以获得[GitHub学生包](https://education.github.com/pack)，其中包含50美元的DigitalOcean信用（可用于一年最低级别的托管）。
 
-## Reliable, But Not Recommended
+## 可靠但不推荐
 
-| Name | Price | Type | Features | Notes |
+| 名称 | 价格 | 类型 | 功能 | 备注 |
 |------|-------|------|----------|-------|
-| [GitHub](https://www.github.com) pages | Free | Static Hosting | Unlimited space | Your website might be taken down by modders using the DMCA |
-| [BitBucket](https://confluence.atlassian.com/bitbucket/publishing-a-website-on-bitbucket-cloud-221449776.html) | Free | Static Hosting | Unlimited space | We don't know how well this works |
-| [Netlify](https://www.netlify.com/) | Free | Static Hosting CDN | 100 GB bandwidth | Operates primarily as a build service and CDN. Reliable, but free tier may be further limited in future. |
+| [GitHub](https://www.github.com) pages | 免费 | 静态托管 | 无限空间 | 你的网站可能会因使用DMCA的modder而被关闭 |
+| [BitBucket](https://confluence.atlassian.com/bitbucket/publishing-a-website-on-bitbucket-cloud-221449776.html) | 免费 | 静态托管 | 无限空间 | 我们不知道这能有多好用 |
+| [Netlify](https://www.netlify.com/) | 免费 | 静态托管CDN | 100 GB带宽 | 主要作为构建服务和CDN运行。可靠，但免费层可能会进一步受限。|
 
-## Potentially Unreliable
+## 可能不可靠
 
-| Name | Price | Type | Features | Notes |
+| 名称 | 价格 | 类型 | 功能 | 备注 |
 |------|-------|------|----------|-------|
-| [InfinityFree](https://infinityfree.net/) | Free | Static Hosting |  | We have no experience with this; company might disappear randomly without notice |
-| [Forge](https://getforge.com/features) | Free | Static Hosting | 1 GB bandwidth | We have no experience with this; company might disappear randomly without notice |
-| [Freehostia](http://www.freehostia.com/) | Free | Shared Hosting |  | Potentially unreliable |
-| [000webhost](http://www.000webhost.com/) | Free | Shared Hosting |  | Potentially unreliable; hacked and customer database stolen in October 2015 |
+| [InfinityFree](https://infinityfree.net/) | 免费 | 静态托管 |  | 我们没有使用经验；公司可能会随机消失 |
+| [Forge](https://getforge.com/features) | 免费 | 静态托管 | 1 GB带宽 | 我们没有使用经验；公司可能会随机消失 |
+| [Freehostia](http://www.freehostia.com/) | 免费 | 共享主机 |  | 可能不可靠 |
+| [000webhost](http://www.000webhost.com/) | 免费 | 共享主机 |  | 可能不可靠；2015年10月被黑，客户数据库被盗 |
 
-## Alternatives
+## 替代选项
 
-[LowEndBox](http://lowendbox.com/) is a well-known Virtual Private Server review website, although it primarily features _the super cheap_ options so watch out for unreliable services.
+[LowEndBox](http://lowendbox.com/)是一个知名的虚拟专用服务器评论网站，尽管它主要介绍_超级便宜_的选项，因此请注意不可靠的服务。
 
-## Terms in the Industry
+## 业内术语
 
-* **Co-location:** You build your own server computer and you rent physical space in a data center. You give them your server computer and pay for physical space, bandwidth, and electricity. This option is expensive. You also need to build an entire server from scratch (buy a case, CPU, RAM, hard drive, etc.), and if the hardware dies, it's all on you.
-* **Dedicated Server:** They have server computers for you. You rent one of them. When you stop service, they give the server to a new customer. This option is less expensive but overkill for simply hosting files. If the server hardware dies, you can request a new one.
-* **Virtual Private Server:** You rent *part* of one of their servers. You are given a certain amount of disk space, CPU and RAM on a server computer. When logging in, it looks like you have an entire operating system to yourself, but it's completely virtual. Your OS might say that you have 4 GB of RAM even if the actual server has 128 GB total shared among several people. This gives you a reasonable amount of control, and you can also host a game server or your own programs. If the server hardware dies, they will move you to a new server.
-* **Shared Hosting:** You are simply given disk space on one of the company's servers. You cannot run your own programs. You are not assigned CPU or RAM. The company makes your files available as a website for you. If the server hardware dies, they will move your files to a new server.
-* **Cloud Hosting:** This option works a bit differently than the others. You are not tied to any physical server. You create an "application," decide to pay for a certain amount of CPU, RAM, and your code is automatically run on any available server in the company's network.
-* **Content Delivery Network (CDN):** You are only given disk space. What makes CDNs different is that it copies your files to tens of servers across the world, so users can download your files much quicker (as the files will be on a nearby server owned by the company). You don't deal with any specific server hardware because your files are just replicated to many servers. CDNs do not support PHP or scripting.
+* **共址托管：** 你自己构建服务器计算机，并在数据中心租用物理空间。你将服务器计算机交给他们，并支付物理空间、带宽和电费。这种选项费用高昂。你还需要从头开始构建整个服务器（购买机箱、CPU、RAM、硬盘等），如果硬件损坏，一切都由你负责。
+* **专用服务器：** 他们为你提供服务器计算机。你租用其中之一。当你停止服务时，他们会将服务器交给新客户。这种选项费用较低，但对于简单的文件托管来说过于复杂。如果服务器硬件损坏，你可以请求更换。
+* **虚拟专用服务器：** 你租用服务器的一部分。你在服务器计算机上获得一定数量的磁盘空间、CPU和RAM。登录时，看起来你拥有一个完整的操作系统，但它是完全虚拟的。你的操作系统可能显示你有4 GB的RAM，即使实际服务器总共有128 GB，与几个人共享。这给你合理的控制权，你还可以托管游戏服务器或自己的程序。如果服务器硬件损坏，他们会将你移动到新服务器。
+* **共享主机：** 你在公司的服务器上获得磁盘空间。你不能运行自己的程序。你没有被分配CPU或RAM。公司会将你的文件作为网站提供。如果服务器硬件损坏，他们会将你的文件移到新服务器。
+* **云主机：** 这种选项的工作方式与其他选项有些不同。你不与任何物理服务器绑定。你创建一个“应用程序”，决定支付一定数量的CPU、RAM，然后你的代码会在公司网络中的任何可用服务器上自动运行。
+* **内容分发网络（CDN）：** 你只获得磁盘空间。CDN的不同之处在于它将你的文件复制到世界各地的几十个服务器上，因此用户可以更快地下载你的文件（因为文件将位于公司拥有的附近服务器上）。你不需要处理任何特定的服务器硬件，因为你的文件只是复制到多个服务器上。CDN不支持PHP或脚本。
 
-_Note:_ "Managed" vs "Unmanaged" — with an unmanaged service, you are your own systems administrator. If something goes wrong, you have to fix it yourself (unless it's a hardware/hosting company issue). However, unmanaged is much cheaper.
+_注意：_ “托管”与“非托管”——在非托管服务中，你是自己的系统管理员。如果出现问题，你必须自己解决（除非是硬件/托管公司问题）。然而，非托管服务要便宜得多。

@@ -1,20 +1,20 @@
-If you wish to localize the launcher, simply edit the launcher files.
+如果你希望本地化启动器，只需编辑启动器文件。
 
-The launcher uses Java's localization system, which does permit multiple languages. If you only plan to support one language, you can just edit the existing language file.
+启动器使用Java的本地化系统，该系统允许多种语言。如果你只计划支持一种语言，你可以直接编辑现有的语言文件。
 
-If you plan on supporting multiple languages, this is untested, but theoretically you can affix the language code after the filename (i.e. `Launcher_de.properties` or `Launcher_fr.properties`) and Java *should* detect the correct one, falling back to the existing file if there is no language file for the user's language.
+如果你计划支持多种语言，这尚未经过测试，但理论上你可以在文件名后附加语言代码（例如`Launcher_de.properties`或`Launcher_fr.properties`），Java *应该*会检测到正确的文件，如果没有用户语言的语言文件，则会回退到现有文件。
 
-Times, dates, and other numbers should automatically be localized based on the user's system language.
+时间、日期和其他数字应该会根据用户的系统语言自动本地化。
 
-## Encoding
+## 编码
 
-By default, the launcher loads language files using the ISO-8859-1 encoding, which [covers only a subset of world languages](https://en.wikipedia.org/wiki/ISO/IEC_8859-1).
+默认情况下，启动器使用ISO-8859-1编码加载语言文件，该编码[仅覆盖了一部分世界语言](https://en.wikipedia.org/wiki/ISO/IEC_8859-1)。
 
-To support other languages, the launcher can now optionally load your resource file as UTF-8. If you wish to do this, you must save the file as "UTF-8 with BOM".
-The BOM (byte-order mark) is a sequence of bytes at the beginning of the file that the launcher uses to detect that the file is UTF-8 and not ISO-8859-1.
+为了支持其他语言，启动器现在可以选择将你的资源文件加载为UTF-8。如果你希望这样做，必须将文件保存为“带BOM的UTF-8”。
+BOM（字节顺序标记）是文件开头的一系列字节，启动器用它来检测文件是UTF-8而不是ISO-8859-1。
 
-Notepad++ can convert files to this encoding:
+Notepad++可以将文件转换为这种编码：
 
-![Screenshot of notepad++ Encoding menu](https://i.witch.press/Xhak9oFc.png)
+![Notepad++编码菜单的截图](https://i.witch.press/Xhak9oFc.png)
 
-If your chosen text editor has a similar option that should also work.
+如果你选择的文本编辑器有类似的选项，也应该可以使用。

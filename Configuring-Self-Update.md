@@ -1,21 +1,21 @@
-The bootstrap is a separate program used to self-update the launcher. Following these instructions will generate the bootstrap program.
+引导程序是一个用于自我更新启动器的独立程序。按照这些说明将生成引导程序。
 
-## What The Boostrapper Does
+## 引导程序的功能
 
-1. When the boostrapper loads, it picks a folder to store the launcher's files and modpacks ([here's the code](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/blob/master/launcher-bootstrap/src/main/java/com/fabric-of-tetrahedron/Launcher-SKCraft/Bootstrap.java#L193)).
-2. If the launcher has already been downloaded (it checks in the `launcher/` folder), the boostrapper will run the launcher.
-3. If not:
-    1. A `latest.json` file from your website is fetched (you make this file below).
-    2. The URL to the launcher in the `latest.json` file is used to download the real launcher.
-    3. The launcher is run.
+1. 当引导程序加载时，它会选择一个文件夹来存储启动器的文件和mod包（[这是代码](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/blob/master/launcher-bootstrap/src/main/java/com/fabric-of-tetrahedron/Launcher-SKCraft/Bootstrap.java#L193)）。
+2. 如果启动器已经下载（它会检查`launcher/`文件夹），引导程序将运行启动器。
+3. 如果没有下载：
+    1. 从你的网站获取一个`latest.json`文件（你将在下面创建这个文件）。
+    2. 使用`latest.json`文件中的URL下载真正的启动器。
+    3. 运行启动器。
 
-How does update work? The boostrap doesn't actually update: the launcher does. The next time the boostrapper is launched, the bootstrapper uses the newest downloaded version.
+更新是如何工作的？实际上，引导程序不会更新：启动器会更新。下次引导程序启动时，引导程序将使用最新下载的版本。
 
 ## latest.json
 
-One of the sample files is `latest.json`. In it, it contains a link to a copy of the launcher for download, as well as the latest launcher version.
+其中一个示例文件是`latest.json`。其中包含启动器下载链接以及最新的启动器版本。
 
-The file looks like:
+文件内容如下：
 
 ```json
 {
@@ -24,41 +24,41 @@ The file looks like:
 }
 ```
 
-The version should correspond to the version in `build.gradle` (in the source code). Change "4.0.1" to whatever version is in `build.gradle` at the moment.
+版本应对应于`build.gradle`中的版本（在源代码中）。将"4.0.1"更改为当前`build.gradle`中的版本。
 
-You can also change the version to `build.gradle` to whatever you want. Unlike the package/modpack version, this version **must** be a proper version string (X.Y.Z), and you should always increase it. Note that 1.1.10 is greater than 1.1.9, and 1.2.0 is greater than both 1.1.9 and 1.1.10.
+你也可以将版本更改为`build.gradle`中的任意值。与包/模组版本不同，此版本**必须**是一个正确的版本字符串（X.Y.Z），并且你应始终增加它。注意，1.1.10大于1.1.9，1.2.0大于1.1.9和1.1.10。
 
-## Backwards compatibility
+## 向后兼容性
 
-Older versions of the launcher required the launcher JAR to be compressed with the `pack200` compression tool. However, this tool was deprecated in Java 11 and removed completely in Java 14. This poses a problem for us, because until recently the bootstrapper and launcher both assume the launcher download will be packed - but will fail to unpack it if the user has a Java version above 14.
+旧版本的启动器要求启动器JAR使用`pack200`压缩工具进行压缩。然而，该工具在Java 11中被弃用，并在Java 14中完全移除。这对我们来说是一个问题，因为直到最近，引导程序和启动器都假定启动器下载将是压缩的 - 但如果用户的Java版本高于14，将无法解压它。
 
-If you have previously been distributing packed launchers, it's recommended to provide one last packed update for old clients - update to a launcher version past [`daa955fa`](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/commit/daa955fac6618be5d880333c3ee162aea46e21b3) and, crucially, change the location that it looks towards for updates (you should also update your bootstrapper for new users). For example, create a new update JSON at `https://example.com/latest-v2.json` and only update that file with new launcher updates from now on. This allows you to maintain basic support for old clients while ensuring new users with new Java versions can use the launcher.
+如果你之前一直在分发压缩的启动器，建议为旧客户端提供最后一个压缩更新 - 更新到[`daa955fa`](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/commit/daa955fac6618be5d880333c3ee162aea46e21b3)之后的启动器版本，并且最重要的是，更改它查找更新的位置（你还应该为新用户更新你的引导程序）。例如，创建一个新的更新JSON，位于`https://example.com/latest-v2.json`，从现在起只用这个文件更新启动器。这允许你在确保新用户可以使用新Java版本的启动器的同时，保持对旧客户端的基本支持。
 
-The current version of the launcher & bootstrapper ignore the previously-introduced `packed` key completely, and will always write a filename ending in `.jar`. The bootstrapper can no longer decompress pack200 files and will consider any `.jar.pack` files non-working.
+当前版本的启动器和引导程序完全忽略先前引入的`packed`键，并始终写入以`.jar`结尾的文件。引导程序不再能解压pack200文件，并将任何`.jar.pack`文件视为不可用。
 
-### Creating the .jar.pack (LEGACY ONLY - SEE ABOVE)
+### 创建.jar.pack（仅限遗留版 - 见上文）
 
-:warning: **THIS IS ONLY REQUIRED FOR LEGACY DISTRIBUTION AND DOES NOT APPLY FOR NEW LAUNCHERS** :warning: 
+:warning: **这仅适用于遗留分发，不适用于新启动器** :warning:
 
-Take the launcher file and run it through the [pack200 tool](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html) that comes with the JDK. Upload this to the website and also change the URL in latest.json (also on your site).
+使用JDK附带的[pack200工具](http://docs.oracle.com/javase/7/docs/technotes/tools/share/pack200.html)处理启动器文件。将其上传到网站，并更改网站上latest.json中的URL。
 
 ```
 pack200 --no-gzip launcher.jar.pack launcher-X.Y.Z.jar
 ```
 
-(That command makes `launcher.jar.pack` from `launcher-X.Y.Z.jar` in the same folder.)
+（该命令在同一文件夹中从`launcher-X.Y.Z.jar`生成`launcher.jar.pack`。）
 
-## Customizing the Bootstrapper
+## 自定义引导程序
 
-Inside the folder `launcher-bootstrap/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft/` will be:
+在文件夹`launcher-bootstrap/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft/`中有：
 
-* `lang/`, which contains language files you should change
-* `bootstrap.properties`, which contain important settings you must change
-* `bootstrapper_icon.png`, which is the bootstrapper icon
+* `lang/`，包含你应该更改的语言文件
+* `bootstrap.properties`，包含你必须更改的重要设置
+* `bootstrapper_icon.png`，引导程序图标
 
-![Bootstrap Resources](http://i.imgur.com/ieVagfT.png)
+![引导资源](http://i.imgur.com/ieVagfT.png)
 
-The properties file is one of the most important. It looks like:
+属性文件是最重要的文件之一。它看起来像这样：
 
 ```properties
 homeFolderWindows=Example Launcher
@@ -67,90 +67,92 @@ launcherClass=com.skcraft.launcher.Launcher
 latestUrl=http://example.com/latest.json
 ```
 
-* "homeFolderWindows" is the folder in "My Documents" (i.e. `C:\Users\Name\Documents\Example Launcher`)
-* "homeFolder" is the folder in the user's home folder (i.e. `/home/user/.examplelauncher`)
-* "launcherClass" does not need to be changed unless you are using the [[Fancy Launcher]]
-* "latestUrl" should point to `latest.json` on your website
+* "homeFolderWindows" 是在“我的文档”中的文件夹（例如`C:\Users\Name\Documents\Example Launcher`）
+* "homeFolder" 是用户主文件夹中的文件夹（例如`/home/user/.examplelauncher`）
+* "launcherClass" 不需要更改，除非你使用的是[[Fancy Launcher]]
+* "latestUrl" 应指向你网站上的`latest.json`
 
-## Recompiling
+## 重新编译
 
-1. Recompile the entire launcher again (using `gradlew clean build`).
-2. Double click the `.jar` file in `launcher-bootstrap/build/libs` to make sure it works.
-3. Check your home folder (BSD/Linux/Mac OS X users) or `My Documents` (Windows users) to see the folder name that you used.
+1. 再次重新编译整个启动器（使用`gradlew clean build`）。
+2. 双击`launcher-bootstrap/build/libs`中的`.jar`文件以确保其正常工作。
+3. 检查你的主文件夹（BSD/Linux/Mac OS X用户）或“我的文档”（Windows用户），以查看你使用的文件夹名称。
 
-![My Documents](http://i.imgur.com/aYLSbo2.png)
+![我的文档](http://i.imgur.com/aYLSbo2.png)
 
-If everything works, you are done! Give players a copy of the bootstrapper `.jar` file.
+如果一切正常，你就完成了！给玩家一个引导程序`.jar`文件的副本。
 
-## Distributing Executables
+## 分发可执行文件
 
-While you can provide the .jar for download, it comes with two downfalls: (1) the file will be useless if Java is not already installed; and (2) your launcher will have no program icon.
+虽然你可以提供.jar供下载，但它有两个缺点：（1）如果未安装Java，文件将无用；（2）你的启动器将没有程序图标。
 
-There are two ways to solve the problem:
+有两种方法可以解决这个问题：
 
-1. Create .exe and .app wrappers for Windows and Mac OS X.
-2. Create an installer that automatically installs Java and sets up shortcuts.
+1. 为Windows和Mac OS X创建.exe和.app包装器。
+2. 创建一个自动安装Java并设置快捷方式的安装程序。
 
-Since most of your players will have Java installed already (they are, after all, Minecraft players), releasing just a .jar is perfectly reasonable as well.
+由于大多数玩家已经安装了Java（毕竟他们是Minecraft玩家），发布一个.jar也是完全合理的。
 
-### .exe Wrapper
+### .exe包装器
 
-There are several tools that create an .exe from a .jar:
+有几个工具可以将.jar创建为.exe：
 
 * [launch4j](http://launch4j.sourceforge.net/)
 * [WinRun4J](http://winrun4j.sourceforge.net/)
 * [Excelsior JET](http://www.excelsiorjet.com/)
 * [JSmooth](http://jsmooth.sourceforge.net/)
 
-The author has personal experience with launch4j and can recommend it, but the other options may work even better.
+作者对launch4j有个人经验，可以推荐它，但其他选项可能更好。
 
-**Warning:** Later versions of Internet Explorer and Google Chrome will mark an executable as untrustworthy unless (1) it has been downloaded thousands of times, (2) it has been downloaded from a trusted website, or (3) it has been been [digitally signed](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file) using a "code signing certificate" that costs money. To run an untrusted executable, the user has to find a hidden "ignore this warning" button.
+**警告：** 最新版本的Internet Explorer和Google Chrome会将可执行文件标记为不可信，除非（1）它已被下载数千次，（2）它是从可信网站下载的，或者（3）它已使用“代码签名证书”[数字签名](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file)，该证书需付费。要运行不可信的可执行文件，用户必须找到一个隐藏的“忽略此警告”按钮。
 
-Signing the executable is the easiest solution to this problem, but it does come with monetary costs. If you want to instead rely on your executable accruing many downloads, make sure to use the bootstrapper (and not the launcher) for your executable. Why? Every time you release a new .exe, you start over with a new download count, but that's not a problem with the bootstrapper program that you never update.
+签名可执行文件是解决此问题的最简单方法，但它确实需要一定的费用。如果你希望通过增加下载次数来提高可执行文件的可信度，请确保使用引导程序（而不是启动器）作为可执行文件。为什么？每次你发布一个新的.exe，你都要从一个新的下载次数重新开始，但这对从不更新的引导程序来说不是问题。
 
-With the bootstrapper, you can still release as many *launcher* updates as you want.
+使用引导程序，你仍然可以发布尽可能多的*启动器*更新。
 
-### .app Wrapper
+### .app包装器
 
-Apple provides [tools to create .app bundles](https://developer.apple.com/library/mac/documentation/Java/Conceptual/Java14Development/03-JavaDeployment/JavaDeployment.html) of .jar files.
+苹果提供了[工具来创建.jar文件的.app捆绑包](https://developer.apple.com/library/mac/documentation/Java/Conceptual/Java14Development/03-JavaDeployment/JavaDeployment.html)。
 
-Windows users without access to Mac OS X can create .zip.app bundles using Maven, Ant and Gradle, but this is outside the scope of the article. Since the launcher is already built using Gradle, modifying the build files to also produce .zip.apps is perhaps the easiest approach. Be aware, however, that the Gradle plugin for building these Mac OS X applications is pretty limited compared to its Maven plugin counterpart, and did not even work for the author.  
+没有Mac OS X的Windows用户可以使用Maven、Ant和Gradle创建.zip.app捆绑包，但这超出了本文的范围。由于启动器已经使用Gradle构建，因此修改构建文件以同时生成.zip.apps可能是最简单的方法。然而，Gradle用于构建这些Mac OS X应用程序的插件相对有限，作者甚至无法使用。
 
-### Linux Package
+### Linux包
 
-It is possible to build a Linux package for every Linux distribution that you are interested in, but this is outside the scope of the article. It is easiest to just provide the .jar for Linux users.
+可以为你感兴趣的每个Linux发行版构建一个Linux包，但这超出了本文的范围。最简单的方法是仅为Linux用户提供.jar。
 
-There are other good options, such as [AppImage](https://appimage.org/).
+还有其他不错的选择，例如[AppImage](https://appimage.org/)。
 
-### Creating Installers
+### 创建安装程序
 
-If you prefer creating an installer, there are many options available to you. The author has no experience with creating an installer for Java applications, and so the following is only general advice.
+如果你更喜欢创建一个安装程序，有许多选项可供选择。作者没有创建Java应用程序安装程序的经验，因此以下仅为一般建议。
 
-Some tools can _target_ Windows, Mac OS X, and Linux all in one go. Other tools can only create an installer for one platform. When looking for an installer, look out for its support of Java applications. For example, support for running .jar files is important, as well as the ability to automatically download and install the JRE.
+有些工具可以一键创建Windows、Mac OS X和Linux的安装程序。其他工具只能为一个平台创建安装程序。在寻找安装程序时，请注意其对Java应用程序的支持。例如，支持运行.jar文件和自动下载和安装JRE非常重要。
 
-Windows has a built-in installer framework called Windows Installer, whose files are often identified with an .msi extension. Some Windows-targeted installer builders use this framework, while others don't.
+Windows有一个内置的安装程序框架，称为Windows Installer，其文件通常以.msi扩展名识别。某些针对Windows的安装程序构建器使用此框架，而其他则不使用。
 
-Some of these tools involve going through a bunch of wizards. Others involve writing install scripts/configuration files by hand.
+这些工具中的一些涉及通过大量向导。其他工具涉及手动编写安装脚本/配置文件。
 
-* Windows target:
-    * [NSIS](http://nsis.sourceforge.net/Main_Page) is a popular free Windows-target installer builder, although it requires editing NSIS scripts.
-    * [WiX](http://wixtoolset.org/) is a popular .msi-based (Windows-target) installer builder, but it has a large learning curve.
-* Multi-platform target:
-    * [IzPack](http://izpack.org/) is an open source installer builder that is built on Java.
-    * [install4j](https://www.ej-technologies.com/products/install4j/overview.html) is a commercial installer builder specifically for Java applications.
-    * [InstallBuilder](http://installbuilder.bitrock.com/index.html) is a commercial installer builder.
-    * [Advanced Installer](http://www.advancedinstaller.com/) is a popular commercial installer builder.
-    * [InstallShield](http://www.installshield.com/) is a popular commercial installer builder.
+* Windows目标：
+    * [NSIS](http://nsis.sourceforge.net/Main_Page)是一个流行的免费Windows目标安装程序构建器，尽管它需要编辑NSIS脚本。
+    * [WiX](http://wixtoolset.org/)
 
-By no means is this an exhaustive list.
+是一个流行的基于.msi的（Windows目标）安装程序构建器，但它有一个很大的学习曲线。
+* 多平台目标：
+    * [IzPack](http://izpack.org/)是一个基于Java的开源安装程序构建器。
+    * [install4j](https://www.ej-technologies.com/products/install4j/overview.html)是一个专门针对Java应用程序的商业安装程序构建器。
+    * [InstallBuilder](http://installbuilder.bitrock.com/index.html)是一个商业安装程序构建器。
+    * [Advanced Installer](http://www.advancedinstaller.com/)是一个流行的商业安装程序构建器。
+    * [InstallShield](http://www.installshield.com/)是一个流行的商业安装程序构建器。
 
-## Pushing Launcher Updates
+这绝不是一个详尽的列表。
 
-Whenever you want to push an update:
+## 推送启动器更新
 
-1. Update the version in `build.gradle` (NOTE: Unlike the versions for modpacks, this version should actually be a proper version like #.#.# or #.#, or #).
-2. Recompile the launcher.
-3. Upload the new launcher .jar.
-4. Update the version number and URL in `latest.json`.
+每当你想推送更新时：
 
-You never should need to update the bootstrapper.
+1. 更新`build.gradle`中的版本（注意：与mod包版本不同，此版本应为正确的版本，例如#.#.#或#.#或#）。
+2. 重新编译启动器。
+3. 上传新的启动器.jar。
+4. 更新`latest.json`中的版本号和URL。
+
+你永远不需要更新引导程序。
