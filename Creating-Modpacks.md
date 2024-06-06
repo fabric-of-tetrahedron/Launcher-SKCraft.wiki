@@ -21,7 +21,7 @@
 
 * **Launch:** 添加额外的启动时Java标志，每行一个。
 * **User Files:** 列出启动器如果客户端已经存在这些文件，将不会重新下载或替换的文件。
-* **Optional Features:** 配置用户可以开启或关闭的文件集。这在[[Optional Features]]中有详细解释。
+* **Optional Features:** 配置用户可以开启或关闭的文件集。这在[[Optional-Features]]中有详细解释。
 
 ## 添加Mods
 
@@ -37,7 +37,7 @@ Mod包的结构类似于Minecraft的文件夹，因此你有一个config文件�
 
 ![Loaders](http://i.imgur.com/jmaINfZ.png)
 
-有关loaders的进一步详情，请参阅[[Using Loaders]]。
+有关loaders的进一步详情，请参阅[[Using-Loaders]]。
 
 ### 将文件标记为客户端或服务器专用
 
@@ -81,7 +81,7 @@ Mod包的结构类似于Minecraft的文件夹，因此你有一个config文件�
 * 通过你创建mod包时看到的“Edit”对话框
 * 在你想要设置为可选的文件旁边添加特殊文本文件
 
-详见[[Optional Features]]，了解每种方法的解释。
+详见[[Optional-Features]]，了解每种方法的解释。
 
 ## 预检查
 
@@ -101,7 +101,7 @@ Mod包的结构类似于Minecraft的文件夹，因此你有一个config文件�
 
 在你对你的mod包满意后，你需要通过构建工具运行你的mod包，以生成要上传到你网站的文件。
 
-（你也可以通过[[Command Line Tools]]构建你的mod包，这是“更专业”设置的首选方式。）
+（你也可以通过[[Command-Line-Tools]]构建你的mod包，这是“更专业”设置的首选方式。）
 
 要使用GUI，点击“Build”，你应该会看到：
 

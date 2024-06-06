@@ -25,7 +25,7 @@ java -jar launcher-builder-X.Y.Z-SNAPSHOT.jar
 
 ## 部署服务器
 
-请参阅[[Deploying Server Modpacks]]。
+请参阅[[Deploying-Server-Modpacks]]。
 
 ## 生成包列表
 

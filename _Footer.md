@@ -1,1 +1,1 @@
-Need help? See [[Getting Help]].
+需要帮助吗？请参阅[[Getting-Help]].

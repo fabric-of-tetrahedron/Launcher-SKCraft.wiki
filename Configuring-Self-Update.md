@@ -69,7 +69,7 @@ latestUrl=http://example.com/latest.json
 
 * "homeFolderWindows" 是在“我的文档”中的文件夹（例如`C:\Users\Name\Documents\Example Launcher`）
 * "homeFolder" 是用户主文件夹中的文件夹（例如`/home/user/.examplelauncher`）
-* "launcherClass" 不需要更改，除非你使用的是[[Fancy Launcher]]
+* "launcherClass" 不需要更改，除非你使用的是[[Fancy-Launcher]]
 * "latestUrl" 应指向你网站上的`latest.json`
 
 ## 重新编译

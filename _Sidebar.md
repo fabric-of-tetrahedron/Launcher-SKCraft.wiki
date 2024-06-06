@@ -1,6 +1,6 @@
 # Launcher Wiki
 
-Tutorial
+教程
 
 1. [[Initial-Steps]]
     * [[Initial-Steps#Customizing the Launcher]]
@@ -10,7 +10,7 @@ Tutorial
     * [[Command-Line-Tools]]
 3. [[Configuring-Self-Update]]
 
-Launcher Features:
+启动器功能：
 
 * [[Fancy-Launcher]]
 * [[Portable-Mode]]
@@ -20,26 +20,26 @@ Launcher Features:
 * [[Custom-JAR]] (.jar mods)
 * [[Custom-Version-Manifest]]
 
-Customization:
+自定义：
 
 * [[Localization]]
 * [[News-Page-Guide]]
 * [[Custom-Microsoft-OAuth-application]]
 * [[Using-an-IDE]] (Eclipse, IntelliJ)
 
-Additional Reading:
+附加阅读：
 
 * [[FAQ]]
 * [[Common-Problems]]
 * [[Website-Hosting]]
 * [[Getting-Help]]
 
-**Find the launcher useful?**
+觉得此启动器有用吗？
 
-Donate to obw, the current maintainer:
+捐赠给obw，目前的维护者：
 
 [![Support obw on Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/offbeatwitch/donate)
 
-Donate to sk89q, the original maintainer:
+捐赠给sk89q，最初的维护者：
 
 [![Support sk89q on Patreon](https://i.imgur.com/Sg03Bzc.png)](https://www.patreon.com/sk89q)
