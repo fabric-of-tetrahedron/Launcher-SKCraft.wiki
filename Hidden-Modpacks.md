@@ -1,38 +1,38 @@
-It is possible to create modpacks that only appear if the user enters a special "key."
+可以创建仅在用户输入特定“密钥”时出现的模组包。
 
-If you have PHP support, the Modpack Creator can generate a package listing file for you automatically to support this feature. See [[Creating Modpacks]].
+如果你有 PHP 支持，Modpack 创建工具可以为你自动生成支持此功能的包列表文件。参见 [[Creating-Modpacks]]。
 
-## Launcher Setup
+## 启动器设置
 
-Make sure that in `launcher.properties`, you configure the  `packageListUrl` parameter so it has a "%s" that will be replaced with a (URL-encoded) copy of the game key that the user can set in the settings.
+确保在 `launcher.properties` 中配置 `packageListUrl` 参数，使其包含一个“%s”，这个“%s”会被用户在设置中设置的游戏密钥（经过 URL 编码）替换。
 
-### How It Works
+### 工作原理
 
-For example, if your properties file looked like:
+例如，如果你的属性文件如下所示：
 
 ```ini
 packageListUrl=http://example.com/packages.json?key=%s
 ```
 
-And in options, the user set this:
+而在选项中，用户设置了这个：
 
 ![Options](http://i.imgur.com/h6lWNF2.png)
 
-It would load the following URL:
+它会加载以下 URL：
 
 `http://example.com/packages.json?key=secret`
 
-## Manual Package Listing File
+## 手动包列表文件
 
-You can also manually set up the feature with the PHP script provided below. Your website needs PHP scripting support. Dropbox will **not** work.
+你也可以使用下面提供的 PHP 脚本手动设置此功能。你的网站需要支持 PHP 脚本。Dropbox **不**会工作。
 
-## Example PHP Script
+## 示例 PHP 脚本
 
-The following is an example PHP script that reads the key parameter to show an extra modpack:
+以下是一个示例 PHP 脚本，它读取密钥参数以显示一个额外的模组包：
 
 ```php
 <?php
-// This file automatically generates packages.json
+// 此文件自动生成 packages.json
 
 function getPackageData($pathname) {
     $data = json_decode(file_get_contents($pathname));
@@ -61,7 +61,7 @@ $document = [
     'packages' => [],
 ];
 
-// Get packages in the same folder
+// 获取同一文件夹中的包
 foreach ($files as $file) {
     $data = getPackageData($file);
     if ($data !== null) {
@@ -69,11 +69,12 @@ foreach ($files as $file) {
     }
 }
 
-// If the key is 'secret', then add the package from 'private/beta.json'
+// 如果密钥是 'secret'，则添加来自 'private/beta.json' 的包
 if ($key == "secret") {
     $document['packages'][] = getPackageData("private/beta.json");
 }
 
 header("Content-Type: text/plain");
 echo json_encode($document, JSON_PRETTY_PRINT);
+?>
 ```

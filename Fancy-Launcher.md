@@ -1,33 +1,33 @@
-The fancy launcher can be found in `launcher-fancy`. It is identical to the regular launcher except that it uses a skin.
+可以在源码的 `launcher-fancy` 目录中找到高级启动器。它与普通启动器相同，只是使用了一个皮肤。
 
 ![The Skin](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/raw/master/readme/launcher_skinned.png)
 
-## Usage
+## 使用方法
 
-Simply use the fancy launcher's .jar instead of the regular launcher's .jar.
+只需使用高级启动器的 .jar 文件替代普通启动器的 .jar 文件。
 
-If you are using the bootstrapper, you will also need to change the "launcherClass" property in the bootstrap properties file to:
+如果你使用引导程序，还需要将引导程序属性文件中的“launcherClass”属性更改为：
 
 ```ini
 launcherClass=com.skcraft.launcher.FancyLauncher
 ```
 
-The background image can changed in `launcher-fancy/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft`.
+背景图片可以在 `launcher-fancy/src/main/resources/com/fabric-of-tetrahedron/Launcher-SKCraft` 中更改。
 
-## News Page
+## 新闻页面
 
-The news page uses a transparent background so that the launcher background shows through. This can be achieved simply by not specifying a background color on the page.
+新闻页面使用透明背景，以便启动器背景显示出来。这可以通过不在页面上指定背景颜色来实现。
 
-Example code to reproduce the news page seen in the screenshot above is listed below.
+下方列出了重现上方截图中新闻页面的示例代码。
 
-* `block_bg.png` is a translucent solid color PNG because CSS transparent backgrounds don't seem to work with Java's web browser.
-* `logo.png` is the logotype image with a transparent background.
+* `block_bg.png` 是一个半透明的纯色 PNG，因为 CSS 透明背景似乎不适用于 Java 的浏览器。
+* `logo.png` 是带有透明背景的标志图像。
 
 ```html
 <!DOCTYPE html>
 <html>
 <head>
-<title>News Page</title>
+<title>新闻页面</title>
 <style>
 body {
     color: #999999;
@@ -67,26 +67,26 @@ li {
 </div>
 
 <div class="block">
-    <h1>THE CURRENT CHATTER</h1>
+    <h1>最新动态</h1>
 
     <ul>
-        <li>The new public ranch at spawn has been renovated.</li>
-        <li>You can now buy apples for cheap at the market.</li>
-        <li>The rail network has been expanded substantially.</li>
-        <li>A new mob, the Skydragon, has appeared on Vincent.</li>
-        <li>The Vincent server has been updated to Minecraft 1.2!</li>
+        <li>出生点的新公共牧场已经翻新。</li>
+        <li>你现在可以在市场上便宜地买到苹果。</li>
+        <li>铁路网络已经大幅扩展。</li>
+        <li>一种新的怪物，天龙，出现在 Vincent 上。</li>
+        <li>Vincent 服务器已经更新到 Minecraft 1.2！</li>
     </ul>
 </div>
 
 <div class="block">
     <h1>TEAMSPEAK</h1>
 
-    Join our teamspeak channel! <strong>ts.example.com</strong>
+    加入我们的 Teamspeak 频道！ <strong>ts.example.com</strong>
 </div>
 </body>
 </html>
 ```
 
-## Disadvantages
+## 缺点
 
-The fancy version adds about 2 megabytes to the file size of the launcher and also consumes more memory.
+高级版本增加了大约 2M 字节的启动器文件大小，同时也消耗更多内存。

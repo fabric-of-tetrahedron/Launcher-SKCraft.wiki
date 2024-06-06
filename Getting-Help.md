@@ -1,6 +1,6 @@
-If you need help, you can:
+如果你需要帮助，你可以：
 
-* [Open a discussion](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/discussions/new) here on GitHub
-* [Join the SKCraft Discord](https://discord.gg/BjsTzjqaJ9) and ask in the Launcher #support channel
-* [Join us on IRC: #sklauncher on EsperNet (irc.esper.net)](https://webchat.esper.net/?channels=sklauncher)
-* [Contact @offbeatwitch on Twitter](http://www.twitter.com/offbeatwitch)
+* [在GitHub上发起讨论](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/discussions/new)
+* [加入SKCraft Discord](https://discord.gg/BjsTzjqaJ9)并在Launcher的 #support 频道提问
+* [加入我们的IRC：EsperNet上的#sklauncher频道 (irc.esper.net)](https://webchat.esper.net/?channels=sklauncher)
+* [在Twitter上联系@offbeatwitch](http://www.twitter.com/offbeatwitch)
