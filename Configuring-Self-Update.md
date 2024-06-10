@@ -2,7 +2,7 @@
 
 ## 引导程序的功能
 
-1. 当引导程序加载时，它会选择一个文件夹来存储启动器的文件和mod包（[这是代码](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/blob/master/launcher-bootstrap/src/main/java/com/fabric-of-tetrahedron/Launcher-SKCraft/Bootstrap.java#L193)）。
+1. 当引导程序加载时，它会选择一个文件夹来存储启动器的文件和mod包（[这是代码](https://github.com/fabric-of-tetrahedron/Launcher-SKCraft/blob/master/launcher-bootstrap/src/main/java/com/skcraft/launcher/Bootstrap.java#L193)）。
 2. 如果启动器已经下载（它会检查`launcher/`文件夹），引导程序将运行启动器。
 3. 如果没有下载：
     1. 从你的网站获取一个`latest.json`文件（你将在下面创建这个文件）。

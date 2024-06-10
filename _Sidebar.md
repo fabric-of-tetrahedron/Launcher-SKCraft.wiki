@@ -36,7 +36,11 @@
 
 觉得此启动器有用吗？
 
-捐赠给obw，目前的维护者：
+此分支由pama1234维护！
+捐赠链接：[![Ko-fi](https://a11ybadges.com/badge?logo=kofi)](https://ko-fi.com/pama1234)
+
+
+捐赠给obw，目前的主项目的维护者：
 
 [![Support obw on Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/offbeatwitch/donate)
 
